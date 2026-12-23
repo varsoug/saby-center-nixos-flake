@@ -1,0 +1,7 @@
+/result
+/result-*
+.direnv/
+*.deb
+*.AppImage
+*.log
+__pycache__/
